@@ -6,21 +6,21 @@ By connecting the Device to an iPhone Lightning Port, downloading/opening of the
 # App Developer Mode
 There is a hidden Developer Mode in the Android App, which doesn't really serve much of a purpose at this moment. It could however be interesting to learn about the communication between app and Camera.
 
-#### 1. Enter Developer Mode
+## 1. Enter Developer Mode
   1. Start application without Camera connected
   2. On the "Please connect your DxO ONE" Screen, tap 10x in lower right corner of the screen
   3. (Developer Menu opens)  
 
 ![DxO-App_DevMode#1](https://github.com/rickdeck/DxO-One/assets/62137044/9fcd1c28-002f-4767-9d7e-00add4cedfb2)
 
-#### 2. Quit Developer Mode
+## 2. Quit Developer Mode
   To quit the Developer Mode, you need to disconnect the activated cameras again:
   1. Open Settings-Menu (top-left Gallery button, then select top-left hamburger icon)
-  2. Select [Developer Menu]
+  2. Select `[Developer Menu]`
   3. Disable enabled Camera-Simulators
 
 
-#### 3. Content of Developer Mode Menu
+## 3. Content of Developer Mode Menu
 The developer mode menu offers to connect to two different cameras and an option to instantly crash the app
 ![DxO-App_DevMode#2](https://github.com/rickdeck/DxO-One/assets/62137044/a12bd8d5-d307-4559-b18a-3603a14a0a74)
 
