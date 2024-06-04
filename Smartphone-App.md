@@ -18,7 +18,7 @@ There is a hidden Developer Mode in the Android App, which doesn't really serve 
   3. Disable enabled Camera-Simulators
 
 
-### 3. Content of Developer Mode Menu
+## 3. Content of Developer Mode Menu
 The developer mode menu offers to connect to two different cameras
 
 **Camera Simulator:**
@@ -38,12 +38,12 @@ App will (try to) reach a Raspberry Pi on the local network which runs a (unknow
    1. Crash the App!
 
 
-# Known Versions of DxO-ONE Smartphone Apps:
+# Known DxO-ONE Smartphone App/Firmware Versions:
 
 Here's the list of known releases of the Smartphone App on iOS or Android Store.
 (Source: AppStore/PlayStore)
 
-## Android (com.dxo.one):
+## Android (com.dxo.one)
 
 | Size   |App Version | Release-Date  | Contains Firmware | Comment       |
 | ------ |:------:|:-----------------:|:-------------:|:-------------:|
@@ -54,7 +54,7 @@ Here's the list of known releases of the Smartphone App on iOS or Android Store.
 
 
 
-## iOS (com.dxo.DxO-ONE):
+## iOS (com.dxo.DxO-ONE)
 
 | Size   | App ID/Version         | Release-Date      | Contains Firmware | Comment       |
 | ------ |:------------------:|:-----------------:|:-----------------:|:-------------:|
