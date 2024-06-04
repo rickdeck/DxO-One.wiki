@@ -26,7 +26,7 @@ The developer mode menu offers to connect to two different cameras and an option
 
 
 - **Camera Simulator:**
-  Closed-loop simulator of Camera communication (the App will behave like its connected to a camera, and the simulated Camera will reply as expected with the defined latency)
+  Loop-back simulator of Camera communication (the App will behave like its connected to a camera, and the simulated Camera will reply as expected with the defined latency)
 - **Raspberry Pi Camera Server:**
   App will (try to) reach a Raspberry Pi on the local network which runs a (unknown DxO-proprietary) Camera Server to communicate with. Unfortunately there is no image publicly available of Raspberry Pi to respond correctly.
 
