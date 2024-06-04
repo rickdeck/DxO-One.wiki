@@ -18,7 +18,7 @@ There is a hidden Developer Mode in the Android App, which doesn't really serve 
   3. Disable enabled Camera-Simulators
 
 
-## 3. Content of Developer Mode Menu
+#### 3. Content of Developer Mode Menu
 The developer mode menu offers to connect to two different cameras
 
 **Camera Simulator:**
@@ -43,18 +43,7 @@ App will (try to) reach a Raspberry Pi on the local network which runs a (unknow
 Here's the list of known releases of the Smartphone App on iOS or Android Store.
 (Source: AppStore/PlayStore)
 
-## Android (com.dxo.one)
-
-| Size   |App Version | Release-Date  | Contains Firmware | Comment       |
-| ------ |:------:|:-----------------:|:-------------:|:-------------:|
-|31,9 MB |v1.3|Mar 18, 2019|dxosys_3_2_0_267b1a9e02.bin|
-|32,0 MB |v1.2|May 30, 2018|dxosys_3_2_0_12504d1481.bin|
-|29,2 MB |v1.1|Feb 11, 2018|dxosys_3_0_2_1c88e7f82c.bin|
-|28,2 MB |v1.0|Dec 2, 2017|dxosys_3_0_2_031007c66c.bin|
-
-
-
-## iOS (com.dxo.DxO-ONE)
+## 1. iOS (com.dxo.DxO-ONE)
 
 | Size   | App ID/Version         | Release-Date      | Contains Firmware | Comment       |
 | ------ |:------------------:|:-----------------:|:-----------------:|:-------------:|
@@ -99,3 +88,12 @@ Here's the list of known releases of the Smartphone App on iOS or Android Store.
 |18.79 MB|813114538 1.1 / 5|2015-08-17 08:57:02|(none)|
 |18.79 MB|812585058 1.1 / 5|2015-08-17 08:57:02|(none)|
 |18.79 MB|812116614 1.1 / 5|2015-08-17 08:57:02|(none)|
+
+## 2. Android (com.dxo.one)
+
+| Size   |App Version | Release-Date  | Contains Firmware | Comment       |
+| ------ |:------:|:-----------------:|:-------------:|:-------------:|
+|31,9 MB |v1.3|Mar 18, 2019|dxosys_3_2_0_267b1a9e02.bin|
+|32,0 MB |v1.2|May 30, 2018|dxosys_3_2_0_12504d1481.bin|
+|29,2 MB |v1.1|Feb 11, 2018|dxosys_3_0_2_1c88e7f82c.bin|
+|28,2 MB |v1.0|Dec 2, 2017|dxosys_3_0_2_031007c66c.bin|
