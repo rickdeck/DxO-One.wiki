@@ -18,7 +18,7 @@ There is a hidden Developer Mode in the Android App, which doesn't really serve 
   3. Disable enabled Camera-Simulators
 
 
-### Content of Developer Mode Menu
+### 3. Content of Developer Mode Menu
 The developer mode menu offers to connect to two different cameras
 
 **Camera Simulator:**
